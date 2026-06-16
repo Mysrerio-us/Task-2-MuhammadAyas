@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Data files (Exclude local data from version control)
+data.csv
+*.xls
+*.xlsx
+
+# Environment/OS
+.env
+.venv
+venv/
+.DS_Store
